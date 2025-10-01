@@ -2,7 +2,7 @@
 
 
 # New Measures:-
-1. Americas Shipments = CALCULATE([Shipment Count], locations[Region]= "Americas")
+1. Americas Shipments = CALCULATE([Shipment Count], locations[Region]= "Americas")  
 2. Amount per Shipment = sum(sales[Amount]) / countrows(sales)
 3. ApB = [Total Amount] / [Total Boxes]
 4. ApB 2 = divide([Total Amount], [Total Boxes],"No boxes")
